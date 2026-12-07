@@ -1,10 +1,10 @@
 # Tiny Checkers
 
 [![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/{owner}/{repo}/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/{owner}/{repo}/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Dyuuu121/makefun-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Dyuuu121/makefun-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-> Badge note: replace `{owner}/{repo}` in the rank/reward badge URLs with the real GitHub owner/repository after creating the repository; the first badge and bounty link are already live.
+> Badge note: replace `Dyuuu121/makefun-checkers` in the rank/reward badge URLs with the real GitHub owner/repository after creating the repository; the first badge and bounty link are already live.
 
 ![board](screenshots/board.png)
 
